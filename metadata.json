@@ -1,0 +1,8 @@
+{
+  "name": "Полымя.бел",
+  "description": "Образовательная платформа для юных спасателей-пожарных и военно-патриотических клубов МЧС",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
